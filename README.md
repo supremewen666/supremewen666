@@ -52,15 +52,17 @@ Operating Systems · AI Infrastructure
 
 ### ☁️ Infrastructure, Caching & Cloud
 
-<p align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Redis-CC0000?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Vultr-007BFC?style=for-the-badge&logo=vultr&logoColor=white" alt="Vultr">
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes">
-  <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka">
-  <img src="https://img.shields.io/badge/SGLANG-24A1C1?style=for-the-badge" alt="SGLANG">
-</p>
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" height="40" width="40" alt="PostgreSQL" title="PostgreSQL"><br><sub>PostgreSQL</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" height="40" width="40" alt="Redis" title="Redis"><br><sub>Redis</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" height="40" width="40" alt="Docker" title="Docker"><br><sub>Docker</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/11.15.0/icons/vultr.svg" height="40" width="40" alt="Vultr" title="Vultr"><br><sub>Vultr</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" height="40" width="40" alt="Kubernetes" title="Kubernetes"><br><sub>Kubernetes</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg" height="40" width="40" alt="Kafka" title="Kafka"><br><sub>Kafka</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/sgl-project/sglang/main/assets/logo_square.svg" height="40" width="40" alt="SGLANG" title="SGLANG"><br><sub>SGLANG</sub></td>
+  </tr>
+</table>
 
 ### 📦 探索与项目中涉及
 
