@@ -79,8 +79,8 @@ Operating Systems · AI Infrastructure
 | :--- | :--- | :---: |
 | 📚 [**EasyRAG**](https://github.com/supremewen666/EasyRAG) | 面向学习与实践的 RAG 项目，通过文档、Notebook 和代码拆解加载、索引、检索、生成与评估。 | `(DONE)` |
 | 🧠 [**GovernMem**](https://github.com/supremewen666/GovernMem) | 围绕持久化 Agent 记忆的治理、演化与失败修复开展研究。 | `(NEED_TO_BE_IMPROVED)` |
-| ⚡ [**HIOI_KVSystem**](https://github.com/supremewen666/HIOI_KVSystem) | 主要针对大规模推理kv吞吐的场景，已做到三层缓存机制在QPS 10k场景下抵挡99.6%的性能，目前在横测业界做法 | `(RUNNING)` |
-| 📦 **SandboxIM** | 主要想学习FUSE,WASM,Unkernel在sandbox中的设计，学习OpenIM的架构与后端设计，希望能应用在面试场景 ，目前属于架构设计阶段 | `（(RUNNING)` |
+| ⚡ [**HIOI_KVSystem**](https://github.com/supremewen666/HIOI_KVSystem) | 主要针对大规模推理kv吞吐的场景，已做到三层缓存机制在QPS 10k场景下抵挡99.6%的性能，目前在横测业界方案 | `(RUNNING)` |
+| 📦 **SandboxIM** | 主要想学习FUSE,WASM,Unkernel在sandbox中的设计，学习OpenIM的架构与后端设计，希望能应用在面试场景 ，目前属于架构设计阶段 | `(RUNNING)` |
 
 **期待你在未来的 AI Infra 开源项目/分布式系统相关框架中看到我的贡献**
 
