@@ -18,9 +18,9 @@ Operating Systems · AI Infrastructure
 
 ### 关于我 / About
 
-我是哈尔滨工业大学计算机科学与技术专业本科生，主要关注 **操作系统与 AI infrastructure**，也做过 Agent 记忆机制相关研究，暂时产出失败。
+我是24' HIT CS Undergraduate，主要关注 **系统设计与 AI infrastructure**，也做过 Agent 记忆机制相关研究，暂时产出失败。
 
-比起只看一个系统能做什么，我更想弄清楚它如何运行、资源如何协调，以及性能瓶颈在哪里。目前兴趣集中在 **infra / 传统后端**。
+比起只看一个系统能做什么，我更想弄清楚它如何运行、资源如何协调，以及性能瓶颈在哪里。
 
 ## Feel free to reach me out！ ##
 
